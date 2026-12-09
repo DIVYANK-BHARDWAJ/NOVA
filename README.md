@@ -3,7 +3,7 @@
   <img src="https://img.shields.io/badge/Kafka-Confluent_2.3+-231F20?style=for-the-badge&logo=apachekafka&logoColor=white" alt="Kafka"/>
   <img src="https://img.shields.io/badge/XGBoost-3.0+-006600?style=for-the-badge&logo=xgboost&logoColor=white" alt="XGBoost"/>
   <img src="https://img.shields.io/badge/Tests-500_Passed-brightgreen?style=for-the-badge" alt="Tests"/>
-  <img src="https://img.shields.io/badge/License-Private-red?style=for-the-badge" alt="License"/>
+  <img src="https://img.shields.io/badge/License-All_Rights_Reserved-red?style=for-the-badge" alt="License"/>
 </p>
 
 <h1 align="center">🌌 N O V A</h1>
@@ -660,3 +660,8 @@ All model artifacts include SHA-256 checksums, training cutoff dates, and determ
   <strong>Nova Forge</strong> · MANTHAN 2026<br/>
   <em>Built with precision. Tested with rigor. Deployed with confidence.</em>
 </p>
+
+
+## License, security and community
+
+Original project materials are **All Rights Reserved**. Public access is not permission to copy or redistribute the project. Third-party materials retain their respective terms. See [LICENSE](LICENSE), [Security Policy](SECURITY.md) and [Code of Conduct](CODE_OF_CONDUCT.md).
